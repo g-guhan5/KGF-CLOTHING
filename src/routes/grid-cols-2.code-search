@@ -1,0 +1,21 @@
+# Query: grid-cols-2
+# ContextLines: 1
+
+4 results - 1 file
+
+src\routes\index.tsx:
+  142  
+  143:       <div className="mt-6 grid grid-cols-2 gap-6 border-t border-border pt-8 md:grid-cols-4">
+  144          {[
+
+  261            <form onSubmit={handleSubmit} className="space-y-6">
+  262:             <div className="grid gap-6 sm:grid-cols-2">
+  263                <div className="space-y-2">
+
+  295                </label>
+  296:               <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+  297                  {inquiryOptions.map((opt) => (
+
+  495        <div className="mx-auto max-w-7xl px-6">
+  496:         <div className="grid gap-4 md:grid-cols-2 md:items-center">
+  497            <div>
